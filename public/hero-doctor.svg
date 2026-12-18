@@ -1,0 +1,13 @@
+<svg width="600" height="700" viewBox="0 0 600 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="700" fill="#F0F4F3" rx="16"/>
+  <!-- Simplified doctor illustration -->
+  <circle cx="300" cy="180" r="80" fill="#E7F5EF" stroke="#16876A" stroke-width="2"/>
+  <circle cx="300" cy="180" r="40" fill="#16876A"/>
+  <ellipse cx="300" cy="420" rx="150" ry="180" fill="#E7F5EF" stroke="#16876A" stroke-width="2"/>
+  <!-- Stethoscope -->
+  <path d="M220 260 Q200 280 220 300 Q240 320 280 310" stroke="#16876A" stroke-width="4" fill="none"/>
+  <circle cx="220" cy="260" r="8" fill="#102C3C"/>
+  <!-- Text placeholder -->
+  <text x="300" y="580" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#102C3C">Dr. Anurag Prasad Singh</text>
+  <text x="300" y="610" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#16876A">Nephrology Specialist</text>
+</svg>
