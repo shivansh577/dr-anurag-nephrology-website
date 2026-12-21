@@ -1,6 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import dynamic from "next/dynamic"
+import Head from "next/head"
 import { useMemo, useState } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import {
@@ -180,6 +181,19 @@ export default function EducationPage() {
 
   return (
     <main className="min-h-screen overflow-hidden bg-[#f7faf9] text-[#102d3a]">
+      <Head>
+        <title>Kidney Education | Dr. Anurag Prasad Singh</title>
+        <meta
+          name="description"
+          content="Learn about kidney health, prevention, blood pressure, diabetes and kidney function tests."
+        />
+        <meta property="og:title" content="Kidney Education" />
+        <meta
+          property="og:description"
+          content="Patient education resources for kidney health and prevention."
+        />
+        <meta property="og:type" content="website" />
+      </Head>
       <Navigation locale={locale} setLocale={setLocale} />
 
       {/* HERO */}

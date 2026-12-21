@@ -2,10 +2,20 @@
  * Terms and Conditions page
  * Features: Usage terms, medical disclaimer, user obligations
  */
+import Head from "next/head"
 
 const TermsAndConditionsPage = () => {
   return (
     <main className="min-h-screen bg-gray-50">
+      <Head>
+        <title>Terms and Conditions | Dr. Anurag Prasad Singh</title>
+        <meta
+          name="description"
+          content="Read the terms and conditions for using this nephrology website."
+        />
+        <meta property="og:title" content="Terms and Conditions" />
+        <meta property="og:type" content="website" />
+      </Head>
       <section className="py-24 md:py-32 bg-navy">
         <div className="max-w-3xl mx-auto px-6">
           <div className="bg-white/5 rounded-2xl p-8 md:p-10 border border-navy/10 max-w-2xl mx-auto">

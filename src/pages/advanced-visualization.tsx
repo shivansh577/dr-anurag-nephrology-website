@@ -7,6 +7,7 @@
 
 import { useState } from "react"
 import dynamic from "next/dynamic"
+import Head from "next/head"
 import { useGSAPScrollTrigger, GSAPScrollTrigger } from "../components/gsap-scroll-reveal"
 
 const AdvancedKidneyVisualization = dynamic(
@@ -21,6 +22,19 @@ export default function AdvancedVisualizationPage() {
 
   return (
     <main className="min-h-screen bg-white">
+      <Head>
+        <title>Advanced Kidney Visualization | Dr. Anurag Prasad Singh</title>
+        <meta
+          name="description"
+          content="Explore kidney anatomy with an interactive 3D visualization from Dr. Anurag Prasad Singh."
+        />
+        <meta property="og:title" content="Advanced Kidney Visualization" />
+        <meta
+          property="og:description"
+          content="Explore kidney anatomy with an interactive 3D visualization."
+        />
+        <meta property="og:type" content="website" />
+      </Head>
       {/* Navigation */}
       <nav
         className="border-b border-slate-200/50 backdrop-blur-sm fixed top-0 left-0 right-0 z-50 background-white/80"

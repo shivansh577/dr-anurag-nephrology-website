@@ -1,6 +1,7 @@
 import { useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
+import Head from "next/head"
 import {
   Activity,
   ArrowLeft,
@@ -48,6 +49,19 @@ const DiabetesKidneyHealth = () => {
 
   return (
     <main className="min-h-screen bg-[#F6FAF9] text-[#102C3C]">
+      <Head>
+        <title>Diabetes and Kidney Health | Dr. Anurag Prasad Singh</title>
+        <meta
+          name="description"
+          content="Learn how diabetes affects kidney health and which blood and urine tests help with monitoring."
+        />
+        <meta property="og:title" content="Diabetes and Kidney Health" />
+        <meta
+          property="og:description"
+          content="Understand diabetic kidney disease, screening and prevention."
+        />
+        <meta property="og:type" content="article" />
+      </Head>
       <Navigation locale={locale} setLocale={setLocale} />
 
       <div className="mx-auto max-w-7xl px-5 pb-20 pt-10 sm:px-8 lg:px-10">

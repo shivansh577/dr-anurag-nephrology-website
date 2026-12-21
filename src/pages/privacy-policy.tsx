@@ -2,10 +2,20 @@
  * Privacy Policy page
  * Features: Medical privacy compliance, data protection information
  */
+import Head from "next/head"
 
 const PrivacyPolicyPage = () => {
   return (
     <main className="min-h-screen bg-gray-50">
+      <Head>
+        <title>Privacy Policy | Dr. Anurag Prasad Singh</title>
+        <meta
+          name="description"
+          content="Review how this website handles patient and contact information."
+        />
+        <meta property="og:title" content="Privacy Policy" />
+        <meta property="og:type" content="website" />
+      </Head>
       <section className="py-24 md:py-32 bg-navy">
         <div className="max-w-3xl mx-auto px-6">
           <div className="bg-white/5 rounded-2xl p-8 md:p-10 border border-navy/10 max-w-2xl mx-auto">

@@ -1,6 +1,7 @@
 import { useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
+import Head from "next/head"
 import {
   Activity,
   ArrowLeft,
@@ -82,6 +83,19 @@ const BloodPressureKidneyHealth = () => {
 
   return (
     <main className="min-h-screen bg-[#F6FAF9] text-[#102C3C]">
+      <Head>
+        <title>Blood Pressure and Kidney Health | Dr. Anurag Prasad Singh</title>
+        <meta
+          name="description"
+          content="Understand the connection between blood pressure and kidney health, and learn practical prevention steps."
+        />
+        <meta property="og:title" content="Blood Pressure and Kidney Health" />
+        <meta
+          property="og:description"
+          content="Learn how blood pressure affects kidney function and how to protect kidney health."
+        />
+        <meta property="og:type" content="article" />
+      </Head>
       <Navigation locale={locale} setLocale={setLocale} />
 
       {/* Hero */}
