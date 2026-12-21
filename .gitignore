@@ -10,3 +10,6 @@ build/
 *.log
 .DS_Store
 *.tsbuildinfo
+# Local security audit reports
+audit-report.json
+npm-audit.json
